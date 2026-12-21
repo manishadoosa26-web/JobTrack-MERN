@@ -1,0 +1,105 @@
+.welcome-user {
+  color: #334155;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.logout-btn {
+  background: #4f8fef;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.logout-btn:hover {
+  background: #3478d4;
+}
+
+.main-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 5%;
+  background: white;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-size: 26px;
+  font-weight: 800;
+  color: #4f8fef;
+  text-decoration: none;
+}
+
+.brand span {
+  color: #43b99a;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.nav-links a,
+.nav-actions a {
+  text-decoration: none;
+  color: #53677e;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.nav-links a.active {
+  color: #4f8fef;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-actions .register-btn {
+  background: #4f8fef;
+  color: white;
+  padding: 11px 18px;
+  border-radius: 8px;
+}
+
+.nav-actions .register-btn:hover {
+  background: #3475d0;
+}
+
+@media (max-width: 850px) {
+  .main-navbar {
+    flex-direction: column;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 15px;
+  }
+}
+
+.main-footer {
+  background: #eaf3ff;
+  padding: 30px 20px;
+  text-align: center;
+  margin-top: 30px;
+}
+
+.main-footer h3 {
+  color: #4f8fef;
+  margin-bottom: 10px;
+}
+
+.main-footer p {
+  color: #64748b;
+  font-size: 13px;
+  margin: 7px 0;
+}

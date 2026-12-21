@@ -1,0 +1,155 @@
+.home-page {
+  padding: 25px 5%;
+  background: #f4f8fc;
+  min-height: 100vh;
+}
+
+.hero-section {
+  background: linear-gradient(120deg, #e5f0ff, #e2f8f1);
+  padding: 75px 55px;
+  border-radius: 22px;
+  margin-bottom: 55px;
+}
+
+.hero-tag {
+  color: #43a88d;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.hero-content h1 {
+  color: #263c56;
+  font-size: 46px;
+  line-height: 1.25;
+  margin: 18px 0;
+}
+
+.hero-content h1 span {
+  color: #4f8fef;
+}
+
+.hero-content p {
+  color: #64748b;
+  font-size: 16px;
+  max-width: 550px;
+  line-height: 1.7;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+  display: inline-block;
+  padding: 13px 22px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.primary-btn {
+  background: #4f8fef;
+  color: white;
+}
+
+.secondary-btn {
+  background: white;
+  color: #4f8fef;
+}
+
+.home-categories {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.home-categories h2 {
+  color: #263c56;
+  font-size: 28px;
+}
+
+.home-categories > p {
+  color: #8492a5;
+  margin: 10px 0 30px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.category-card {
+  background: white;
+  padding: 30px 22px;
+  border-radius: 16px;
+  text-align: left;
+  text-decoration: none;
+  border: 1px solid #e5edf5;
+  box-shadow: 0 4px 15px rgba(55, 90, 130, 0.05);
+  transition: 0.25s;
+}
+
+.category-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(55, 90, 130, 0.12);
+}
+
+.category-icon {
+  font-size: 35px;
+  margin-bottom: 18px;
+}
+
+.category-card h3 {
+  color: #263c56;
+  margin-bottom: 10px;
+}
+
+.category-card p {
+  color: #8492a5;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.category-card span {
+  color: #4f8fef;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.home-cta {
+  text-align: center;
+  background: white;
+  padding: 40px 20px;
+  border-radius: 18px;
+  margin-bottom: 25px;
+}
+
+.home-cta h2 {
+  color: #263c56;
+}
+
+.home-cta p {
+  color: #8492a5;
+  margin: 12px 0 22px;
+}
+
+@media (max-width: 750px) {
+  .hero-section {
+    padding: 45px 25px;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+}

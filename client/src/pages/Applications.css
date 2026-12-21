@@ -1,0 +1,109 @@
+.applications-page {
+  min-height: 100vh;
+  padding: 40px 5%;
+  background: #f4f8fc;
+}
+
+.applications-page h1 {
+  color: #4f8fef;
+  margin: 0 0 12px 0;
+  font-size: 32px;
+  line-height: 1.4;
+  display: block;
+}
+
+.applications-page > p {
+  color: #64748b;
+  margin: 0 0 25px 0;
+  font-size: 15px;
+  line-height: 1.6;
+  display: block;
+}
+
+.applications-table-container {
+  overflow-x: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.applications-table-container table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+.applications-table-container th,
+.applications-table-container td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #e8edf3;
+}
+
+.applications-table-container th {
+  background: #eaf3ff;
+  color: #334155;
+}
+
+.applications-table-container td {
+  color: #475569;
+}
+
+.status {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  background: #eaf3ff;
+  color: #4f8fef;
+}
+
+.status.selected {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.status.rejected {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.status.interview {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.empty-applications {
+  background: white;
+  padding: 40px;
+  text-align: center;
+  border-radius: 12px;
+  color: #64748b;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+.status-select {
+  padding: 8px;
+  border: 1px solid #dbe3ed;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  outline: none;
+}
+
+.status-select:focus {
+  border-color: #4f8fef;
+}
